@@ -1,0 +1,721 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore SQL learning topics on JSLearnia, including database fundamentals, queries, joins, aggregation, PostgreSQL and practical database concepts.">
+    <meta name="theme-color" content="#090b1a">
+
+    <title>SQL Learning | JSLearnia</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/programming.css">
+
+    <script src="../js/script.js" defer></script>
+    <script src="../js/programming.js" defer></script>
+</head>
+
+<body>
+
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+
+    <!-- HEADER -->
+    <header class="site-header" id="top">
+
+        <div class="container nav-container">
+
+            <a href="../index.html" class="brand" aria-label="JSLearnia Home">
+                <span class="brand-mark">JS<span>L</span></span>
+                <span class="brand-name">JSLearnia</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="primary-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+
+                <a href="../index.html" class="nav-link">Home</a>
+
+                <a href="../articles/index.html" class="nav-link">
+                    Helpful Articles
+                </a>
+
+                <div class="nav-dropdown">
+                    <a href="index.html" class="nav-link active" aria-current="page">
+                        Programming <span class="chevron">⌄</span>
+                    </a>
+
+                    <div class="dropdown-panel">
+                        <a href="python.html">Python</a>
+                        <a href="sql.html">SQL</a>
+                    </div>
+                </div>
+
+                <a href="../resources/index.html" class="nav-link">
+                    Free Resources
+                </a>
+
+                <a href="../useful-codes/index.html" class="nav-link">
+                    Useful Codes
+                </a>
+
+                <a href="../pages/about.html" class="nav-link">
+                    About
+                </a>
+
+                <a href="../pages/contact.html" class="nav-cta">
+                    Contact <span>↗</span>
+                </a>
+
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main class="programming-library">
+
+        <!-- SQL HERO -->
+        <section class="language-hero container">
+
+            <div class="breadcrumb reveal">
+                <a href="../index.html">Home</a>
+                <span>/</span>
+                <a href="index.html">Programming</a>
+                <span>/</span>
+                <span>SQL</span>
+            </div>
+
+
+            <div class="language-hero-content reveal">
+
+                <div class="language-hero-icon sql-large-icon">
+                    DB
+                </div>
+
+                <div>
+                    <div class="eyebrow">
+                        DATABASES · QUERIES · SQL
+                    </div>
+
+                    <h1>
+                        Make sense of
+                        <span class="gradient-text">data.</span>
+                    </h1>
+
+                    <p>
+                        Learn how databases organise information,
+                        how SQL retrieves and modifies data, and
+                        how queries can answer practical questions.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="#sql-topics" class="button button-primary">
+                            Explore SQL Topics <span>↗</span>
+                        </a>
+
+                        <a href="../useful-codes/index.html" class="button button-secondary">
+                            Useful Codes <span>→</span>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="language-quick-facts reveal">
+
+                <div>
+                    <span class="fact-value">02</span>
+                    <span class="fact-label">Language library</span>
+                </div>
+
+                <div>
+                    <span class="fact-value">04</span>
+                    <span class="fact-label">Learning groups</span>
+                </div>
+
+                <div>
+                    <span class="fact-value" id="sql-topic-count">16</span>
+                    <span class="fact-label">Roadmap topics</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SQL TOPIC LIBRARY -->
+        <section class="language-library-section" id="sql-topics">
+
+            <div class="container section">
+
+                <div class="section-heading reveal">
+
+                    <div>
+                        <div class="eyebrow">SQL LEARNING ROADMAP</div>
+
+                        <h2>
+                            Explore database
+                            <span class="gradient-text">concepts.</span>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Search the SQL roadmap or use the category
+                        filters to find the subjects you want to study.
+                    </p>
+
+                </div>
+
+
+                <!-- SEARCH -->
+                <div class="language-search-box reveal">
+
+                    <span class="search-icon">⌕</span>
+
+                    <input
+                        type="search"
+                        class="topic-search"
+                        placeholder="Search SQL topics..."
+                        aria-label="Search SQL topics">
+
+                    <button
+                        type="button"
+                        class="clear-topic-search"
+                        aria-label="Clear search">
+                        ×
+                    </button>
+
+                </div>
+
+
+                <!-- FILTERS -->
+                <div class="language-filters reveal">
+
+                    <button type="button" class="language-filter active" data-filter="all">
+                        All Topics
+                    </button>
+
+                    <button type="button" class="language-filter" data-filter="basics">
+                        Fundamentals
+                    </button>
+
+                    <button type="button" class="language-filter" data-filter="queries">
+                        Queries
+                    </button>
+
+                    <button type="button" class="language-filter" data-filter="advanced">
+                        Advanced Queries
+                    </button>
+
+                    <button type="button" class="language-filter" data-filter="database">
+                        Database Concepts
+                    </button>
+
+                </div>
+
+
+                <!-- SQL TOPICS -->
+                <div class="topic-library-grid">
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="basics"
+                        data-title="Introduction to Databases"
+                        data-tags="database dbms relational tables records">
+
+                        <span class="learning-topic-number">SQL · 01</span>
+                        <span class="learning-topic-icon">▤</span>
+
+                        <span class="learning-topic-category">FUNDAMENTALS</span>
+
+                        <h3>Introduction to Databases</h3>
+
+                        <p>
+                            Understand databases, database management
+                            systems, tables and records.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="basics"
+                        data-title="Introduction to SQL"
+                        data-tags="sql syntax database language queries">
+
+                        <span class="learning-topic-number">SQL · 02</span>
+                        <span class="learning-topic-icon">DB</span>
+
+                        <span class="learning-topic-category">FUNDAMENTALS</span>
+
+                        <h3>Introduction to SQL</h3>
+
+                        <p>
+                            Learn what SQL is, why it is used
+                            and how SQL statements are structured.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="basics"
+                        data-title="Creating and Managing Tables"
+                        data-tags="create alter drop table ddl">
+
+                        <span class="learning-topic-number">SQL · 03</span>
+                        <span class="learning-topic-icon">▦</span>
+
+                        <span class="learning-topic-category">FUNDAMENTALS</span>
+
+                        <h3>Creating and Managing Tables</h3>
+
+                        <p>
+                            Explore CREATE, ALTER and DROP
+                            statements for database tables.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="basics"
+                        data-title="Inserting Updating and Deleting Data"
+                        data-tags="insert update delete dml records">
+
+                        <span class="learning-topic-number">SQL · 04</span>
+                        <span class="learning-topic-icon">✎</span>
+
+                        <span class="learning-topic-category">FUNDAMENTALS</span>
+
+                        <h3>Inserting, Updating and Deleting Data</h3>
+
+                        <p>
+                            Learn how to insert new records,
+                            update existing data and delete records.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="queries"
+                        data-title="SELECT Statement"
+                        data-tags="select retrieve columns records">
+
+                        <span class="learning-topic-number">SQL · 05</span>
+                        <span class="learning-topic-icon">⌕</span>
+
+                        <span class="learning-topic-category">QUERIES</span>
+
+                        <h3>SELECT Statement</h3>
+
+                        <p>
+                            Retrieve all columns or selected
+                            information from database tables.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="queries"
+                        data-title="WHERE Conditions and Filtering"
+                        data-tags="where filter and or comparison like in between">
+
+                        <span class="learning-topic-number">SQL · 06</span>
+                        <span class="learning-topic-icon">⌗</span>
+
+                        <span class="learning-topic-category">QUERIES</span>
+
+                        <h3>WHERE Conditions and Filtering</h3>
+
+                        <p>
+                            Filter records using conditions,
+                            comparison operators and logical operators.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="queries"
+                        data-title="Sorting and Removing Duplicates"
+                        data-tags="order by distinct sorting ascending descending">
+
+                        <span class="learning-topic-number">SQL · 07</span>
+                        <span class="learning-topic-icon">⇅</span>
+
+                        <span class="learning-topic-category">QUERIES</span>
+
+                        <h3>Sorting and Removing Duplicates</h3>
+
+                        <p>
+                            Use ORDER BY and DISTINCT to organise
+                            and refine query results.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="queries"
+                        data-title="Aggregate Functions"
+                        data-tags="count sum avg min max aggregate">
+
+                        <span class="learning-topic-number">SQL · 08</span>
+                        <span class="learning-topic-icon">∑</span>
+
+                        <span class="learning-topic-category">QUERIES</span>
+
+                        <h3>Aggregate Functions</h3>
+
+                        <p>
+                            Summarise information using COUNT,
+                            SUM, AVG, MIN and MAX.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="queries"
+                        data-title="GROUP BY and HAVING"
+                        data-tags="group by having grouping aggregate conditions">
+
+                        <span class="learning-topic-number">SQL · 09</span>
+                        <span class="learning-topic-icon">▥</span>
+
+                        <span class="learning-topic-category">QUERIES</span>
+
+                        <h3>GROUP BY and HAVING</h3>
+
+                        <p>
+                            Group related records and apply
+                            conditions to grouped results.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="queries"
+                        data-title="SQL Joins"
+                        data-tags="joins inner left right full join tables">
+
+                        <span class="learning-topic-number">SQL · 10</span>
+                        <span class="learning-topic-icon">⇄</span>
+
+                        <span class="learning-topic-category">QUERIES</span>
+
+                        <h3>SQL Joins</h3>
+
+                        <p>
+                            Combine related records from multiple
+                            tables using different types of joins.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="advanced"
+                        data-title="Subqueries"
+                        data-tags="subquery nested queries inner query">
+
+                        <span class="learning-topic-number">SQL · 11</span>
+                        <span class="learning-topic-icon">( )</span>
+
+                        <span class="learning-topic-category">ADVANCED QUERIES</span>
+
+                        <h3>Subqueries</h3>
+
+                        <p>
+                            Write queries within queries and
+                            understand nested query operations.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="advanced"
+                        data-title="CASE Expressions"
+                        data-tags="case when then else conditional">
+
+                        <span class="learning-topic-number">SQL · 12</span>
+                        <span class="learning-topic-icon">?</span>
+
+                        <span class="learning-topic-category">ADVANCED QUERIES</span>
+
+                        <h3>CASE Expressions</h3>
+
+                        <p>
+                            Create conditional results
+                            directly within SQL queries.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="advanced"
+                        data-title="Window Functions"
+                        data-tags="window row_number rank over partition analytical">
+
+                        <span class="learning-topic-number">SQL · 13</span>
+                        <span class="learning-topic-icon">▤</span>
+
+                        <span class="learning-topic-category">ADVANCED QUERIES</span>
+
+                        <h3>Window Functions</h3>
+
+                        <p>
+                            Explore analytical queries and
+                            calculations across related rows.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="database"
+                        data-title="Keys and Constraints"
+                        data-tags="primary foreign unique not null check constraints">
+
+                        <span class="learning-topic-number">SQL · 14</span>
+                        <span class="learning-topic-icon">⌑</span>
+
+                        <span class="learning-topic-category">DATABASE CONCEPTS</span>
+
+                        <h3>Keys and Constraints</h3>
+
+                        <p>
+                            Understand primary keys, foreign keys
+                            and constraints used to maintain data integrity.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="database"
+                        data-title="Views and Indexes"
+                        data-tags="views indexes performance database">
+
+                        <span class="learning-topic-number">SQL · 15</span>
+                        <span class="learning-topic-icon">◉</span>
+
+                        <span class="learning-topic-category">DATABASE CONCEPTS</span>
+
+                        <h3>Views and Indexes</h3>
+
+                        <p>
+                            Explore saved queries, indexes
+                            and their role in database organisation.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                    <article
+                        class="learning-topic-card reveal"
+                        data-topic-card
+                        data-category="database"
+                        data-title="Transactions and PostgreSQL Practice"
+                        data-tags="transactions commit rollback postgresql pgadmin">
+
+                        <span class="learning-topic-number">SQL · 16</span>
+                        <span class="learning-topic-icon">⌘</span>
+
+                        <span class="learning-topic-category">DATABASE CONCEPTS</span>
+
+                        <h3>Transactions and PostgreSQL Practice</h3>
+
+                        <p>
+                            Understand transactions, COMMIT,
+                            ROLLBACK and practical database workflows.
+                        </p>
+
+                        <span class="topic-status">Roadmap topic</span>
+
+                    </article>
+
+
+                </div>
+
+
+                <!-- EMPTY SEARCH RESULT -->
+                <div class="topic-empty-state" hidden>
+
+                    <div class="empty-icon">⌕</div>
+
+                    <h3>No matching SQL topics found.</h3>
+
+                    <p>
+                        Try a different keyword or choose
+                        another topic category.
+                    </p>
+
+                </div>
+
+
+                <div class="programming-note reveal">
+                    <span class="information-icon">ⓘ</span>
+                    <p>
+                        These cards currently represent the SQL
+                        learning roadmap, not published tutorials.
+                        Individual lessons will be linked here as
+                        their content is created. SQL examples will
+                        identify database-specific syntax where relevant.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+
+                <a href="../index.html" class="brand">
+                    <span class="brand-mark">JS<span>L</span></span>
+                    <span class="brand-name">JSLearnia</span>
+                </a>
+
+                <p>
+                    Understand technology. Put it to work.
+                    A place for practical articles, programming
+                    knowledge and useful digital resources.
+                </p>
+
+                <a class="footer-social" href="../pages/contact.html#linkedin">
+                    Connect on LinkedIn <span>↗</span>
+                </a>
+
+            </div>
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="../articles/index.html">Helpful Articles</a>
+                <a href="index.html">Programming</a>
+                <a href="python.html">Python</a>
+                <a href="sql.html">SQL</a>
+                <a href="../resources/index.html">Free Resources</a>
+                <a href="../useful-codes/index.html">Useful Codes</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>JSLearnia</h3>
+                <a href="../pages/about.html">About</a>
+                <a href="../pages/author-notes.html">Author Notes</a>
+                <a href="../pages/contact.html">Contact</a>
+                <a href="../pages/faq.html">Frequently Asked Questions</a>
+                <a href="../pages/sitemap.html">Sitemap</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Information</h3>
+                <a href="../pages/privacy.html">Privacy Policy</a>
+                <a href="../pages/terms.html">Terms of Use</a>
+                <a href="../pages/disclaimer.html">Disclaimer</a>
+                <a href="../pages/report-issue.html">Report an Issue</a>
+            </div>
+
+        </div>
+
+        <div class="container footer-bottom">
+            <span>
+                © <span id="current-year">2026</span>
+                JSLearnia. All rights reserved.
+            </span>
+            <a href="#top">Back to top ↑</a>
+            <span class="footer-note">Built for curious minds.</span>
+        </div>
+
+    </footer>
+
+</body>
+</html>
