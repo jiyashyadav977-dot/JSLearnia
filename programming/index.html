@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Python and SQL programming tutorials, concepts, examples and practical learning resources on JSLearnia.">
+    <meta name="theme-color" content="#090b1a">
+
+    <title>Programming Languages | JSLearnia</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/programming.css">
+
+    <script src="../js/script.js" defer></script>
+    <script src="../js/programming.js" defer></script>
+    <link rel="canonical" href="https://jiyashyadav977-dot.github.io/JSLearnia/programming/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="JSLearnia">
+    <meta property="og:title" content="Programming Languages | JSLearnia">
+    <meta property="og:description" content="Explore Python and SQL programming tutorials, concepts, examples and practical learning resources on JSLearnia.">
+    <meta property="og:url" content="https://jiyashyadav977-dot.github.io/JSLearnia/programming/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Programming Languages | JSLearnia">
+    <meta name="twitter:description" content="Explore Python and SQL programming tutorials, concepts, examples and practical learning resources on JSLearnia.">
+</head>
+
+<body>
+
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+    <!-- HEADER -->
+    <header class="site-header" id="top">
+        <div class="container nav-container">
+
+            <a href="../index.html" class="brand" aria-label="JSLearnia Home">
+                <span class="brand-mark">JS<span>L</span></span>
+                <span class="brand-name">JSLearnia</span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="primary-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+
+                <a href="../index.html" class="nav-link">Home</a>
+
+                <a href="../articles/index.html" class="nav-link">
+                    Helpful Articles
+                </a>
+
+                <div class="nav-dropdown">
+                    <a href="index.html" class="nav-link active" aria-current="page">
+                        Programming <span class="chevron">⌄</span>
+                    </a>
+
+                    <div class="dropdown-panel">
+                        <a href="python.html">Python</a>
+                        <a href="sql.html">SQL</a>
+                    </div>
+                </div>
+
+                <a href="../resources/index.html" class="nav-link">
+                    Free Resources
+                </a>
+
+                <a href="../useful-codes/index.html" class="nav-link">
+                    Useful Codes
+                </a>
+
+                <a href="../pages/about.html" class="nav-link">
+                    About
+                </a>
+
+                <a href="../pages/contact.html" class="nav-cta">
+                    Contact <span>↗</span>
+                </a>
+
+            </nav>
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+        <section class="programming-hero container">
+
+            <div class="breadcrumb reveal">
+                <a href="../index.html">Home</a>
+                <span>/</span>
+                <span>Programming Languages</span>
+            </div>
+
+            <div class="eyebrow reveal">
+                <span class="eyebrow-dot"></span>
+                THINK · WRITE · BUILD
+            </div>
+
+            <div class="programming-hero-content">
+
+                <div class="programming-hero-copy reveal">
+
+                    <h1>
+                        Turn ideas into
+                        <span class="gradient-text">working code.</span>
+                    </h1>
+
+                    <p>
+                        Explore programming concepts, understand how
+                        code works and build practical skills through
+                        dedicated Python and SQL learning libraries.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a href="python.html" class="button button-primary">
+                            Explore Python <span>↗</span>
+                        </a>
+
+                        <a href="sql.html" class="button button-secondary">
+                            Explore SQL <span>→</span>
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="programming-visual reveal" aria-hidden="true">
+
+                    <div class="program-orbit program-orbit-one"></div>
+                    <div class="program-orbit program-orbit-two"></div>
+                    <div class="program-visual-glow"></div>
+
+                    <div class="program-code-card">
+
+                        <div class="program-code-top">
+                            <span></span><span></span><span></span>
+                            <small>learn.py</small>
+                        </div>
+
+                        <div class="program-code-lines">
+                            <p><i>01</i> <b>def</b> learn():</p>
+                            <p><i>02</i> &nbsp;&nbsp;explore()</p>
+                            <p><i>03</i> &nbsp;&nbsp;practice()</p>
+                            <p><i>04</i> &nbsp;&nbsp;<em>return</em> growth</p>
+                        </div>
+
+                        <div class="program-code-status">
+                            <span></span> READY TO LEARN
+                        </div>
+
+                    </div>
+
+                    <span class="program-floating-label python-label">Py · Python</span>
+                    <span class="program-floating-label sql-label">DB · SQL</span>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- LANGUAGE CARDS -->
+        <section class="container programming-language-section">
+
+            <div class="section-heading reveal">
+                <div>
+                    <div class="eyebrow">CHOOSE YOUR LEARNING PATH</div>
+                    <h2>
+                        Two languages.
+                        <span class="gradient-text">Practical possibilities.</span>
+                    </h2>
+                </div>
+
+                <p>
+                    Choose a learning library and explore its
+                    concepts, topics and practical applications.
+                </p>
+            </div>
+
+
+            <div class="language-grid">
+
+                <!-- PYTHON -->
+                <a href="python.html" class="language-card python-card reveal">
+
+                    <div class="language-card-top">
+                        <span class="language-symbol python-symbol">Py</span>
+                        <span class="language-number">01 / LANGUAGE</span>
+                    </div>
+
+                    <div class="language-kicker">PROGRAMMING & AUTOMATION</div>
+
+                    <h3>Python</h3>
+
+                    <p>
+                        Learn programming fundamentals, work with data,
+                        automate repetitive tasks and explore practical
+                        Python applications.
+                    </p>
+
+                    <div class="language-tags">
+                        <span>Fundamentals</span>
+                        <span>Automation</span>
+                        <span>Libraries</span>
+                    </div>
+
+                    <span class="language-link">
+                        Explore Python <b>↗</b>
+                    </span>
+
+                    <div class="language-decoration python-decoration" aria-hidden="true">
+                        PY
+                    </div>
+
+                </a>
+
+
+                <!-- SQL -->
+                <a href="sql.html" class="language-card sql-card reveal">
+
+                    <div class="language-card-top">
+                        <span class="language-symbol sql-symbol">DB</span>
+                        <span class="language-number">02 / LANGUAGE</span>
+                    </div>
+
+                    <div class="language-kicker">DATABASES & DATA</div>
+
+                    <h3>SQL</h3>
+
+                    <p>
+                        Understand databases, write queries, retrieve
+                        information and learn how to work with
+                        structured data.
+                    </p>
+
+                    <div class="language-tags">
+                        <span>Queries</span>
+                        <span>Joins</span>
+                        <span>Databases</span>
+                    </div>
+
+                    <span class="language-link">
+                        Explore SQL <b>↗</b>
+                    </span>
+
+                    <div class="language-decoration sql-decoration" aria-hidden="true">
+                        SQL
+                    </div>
+
+                </a>
+
+            </div>
+        </section>
+
+
+        <!-- LEARNING APPROACH -->
+        <section class="programming-method-section">
+
+            <div class="container path-inner">
+
+                <div class="path-copy reveal">
+
+                    <div class="eyebrow">LEARN AT YOUR OWN PACE</div>
+
+                    <h2>
+                        Build understanding.
+                        <span class="gradient-text">Then build solutions.</span>
+                    </h2>
+
+                    <p>
+                        Programming is more than memorising syntax.
+                        Understand the concepts, practise with examples
+                        and gradually apply them to real tasks.
+                    </p>
+
+                </div>
+
+
+                <div class="path-steps reveal">
+
+                    <div class="path-line"></div>
+
+                    <div class="path-step">
+                        <span class="step-number">01</span>
+                        <div>
+                            <h3>Understand the concept</h3>
+                            <p>Learn what something does and why it matters.</p>
+                        </div>
+                        <span class="step-symbol">⌕</span>
+                    </div>
+
+                    <div class="path-step">
+                        <span class="step-number">02</span>
+                        <div>
+                            <h3>Practise with examples</h3>
+                            <p>Read, write and experiment with code.</p>
+                        </div>
+                        <span class="step-symbol">{ }</span>
+                    </div>
+
+                    <div class="path-step">
+                        <span class="step-number">03</span>
+                        <div>
+                            <h3>Apply your knowledge</h3>
+                            <p>Use programming to solve practical problems.</p>
+                        </div>
+                        <span class="step-symbol">↗</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- IMPORTANT NOTE -->
+        <section class="container programming-note reveal">
+            <span class="information-icon">ⓘ</span>
+            <p>
+                The language pages currently provide topic roadmaps.
+                Individual tutorials and lessons will be added as
+                JSLearnia's learning library develops.
+            </p>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container footer-main">
+
+            <div class="footer-brand">
+
+                <a href="../index.html" class="brand">
+                    <span class="brand-mark">JS<span>L</span></span>
+                    <span class="brand-name">JSLearnia</span>
+                </a>
+
+                <p>
+                    Understand technology. Put it to work.
+                    A place for practical articles, programming
+                    knowledge and useful digital resources.
+                </p>
+
+                <a class="footer-social" href="../pages/contact.html#linkedin">
+                    Connect on LinkedIn <span>↗</span>
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+                <h3>Explore</h3>
+                <a href="../articles/index.html">Helpful Articles</a>
+                <a href="index.html">Programming</a>
+                <a href="python.html">Python</a>
+                <a href="sql.html">SQL</a>
+                <a href="../resources/index.html">Free Resources</a>
+                <a href="../useful-codes/index.html">Useful Codes</a>
+            </div>
+
+
+            <div class="footer-column">
+                <h3>JSLearnia</h3>
+                <a href="../pages/about.html">About</a>
+                <a href="../pages/author-notes.html">Author Notes</a>
+                <a href="../pages/contact.html">Contact</a>
+                <a href="../pages/faq.html">Frequently Asked Questions</a>
+                <a href="../pages/sitemap.html">Sitemap</a>
+            </div>
+
+
+            <div class="footer-column">
+                <h3>Information</h3>
+                <a href="../pages/privacy.html">Privacy Policy</a>
+                <a href="../pages/terms.html">Terms of Use</a>
+                <a href="../pages/disclaimer.html">Disclaimer</a>
+                <a href="../pages/report-issue.html">Report an Issue</a>
+            </div>
+
+        </div>
+
+
+        <div class="container footer-bottom">
+            <span>
+                © <span id="current-year">2026</span>
+                JSLearnia. All rights reserved.
+            </span>
+
+            <a href="#top">Back to top ↑</a>
+
+            <span class="footer-note">Built for curious minds.</span>
+        </div>
+
+    </footer>
+
+</body>
+</html>

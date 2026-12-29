@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- REPLACE THESE DETAILS FOR EVERY ARTICLE -->
+<meta content="A step-by-step overview of publishing a static HTML, CSS and JavaScript website with GitHub Pages and checking the deployed files." name="description"/>
+<meta content="#090b1a" name="theme-color"/>
+<title>How to Publish a Static Website with GitHub Pages | JSLearnia</title>
+<!-- SHARED STYLES -->
+<link href="../css/style.css" rel="stylesheet"/>
+<link href="../css/article-page.css" rel="stylesheet"/>
+<!-- SHARED JAVASCRIPT -->
+<script defer="" src="../js/script.js"></script>
+
+<meta content="Jiyash Yadav" name="author"/><link href="https://jiyashyadav977-dot.github.io/JSLearnia/articles/publish-static-website-github-pages.html" rel="canonical"/><meta content="article" property="og:type"/><meta content="JSLearnia" property="og:site_name"/><meta content="How to Publish a Static Website with GitHub Pages" property="og:title"/><meta content="A step-by-step overview of publishing a static HTML, CSS and JavaScript website with GitHub Pages and checking the deployed files." property="og:description"/><meta content="https://jiyashyadav977-dot.github.io/JSLearnia/articles/publish-static-website-github-pages.html" property="og:url"/><meta content="summary" name="twitter:card"/><meta content="How to Publish a Static Website with GitHub Pages" name="twitter:title"/><meta content="A step-by-step overview of publishing a static HTML, CSS and JavaScript website with GitHub Pages and checking the deployed files." name="twitter:description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to Publish a Static Website with GitHub Pages", "description": "A step-by-step overview of publishing a static HTML, CSS and JavaScript website with GitHub Pages and checking the deployed files.", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": {"@type": "Person", "name": "Jiyash Yadav"}, "publisher": {"@type": "Organization", "name": "JSLearnia"}, "mainEntityOfPage": "https://jiyashyadav977-dot.github.io/JSLearnia/articles/publish-static-website-github-pages.html"}</script></head>
+<body>
+<div aria-hidden="true" class="ambient ambient-one"></div>
+<div aria-hidden="true" class="ambient ambient-two"></div>
+<canvas aria-hidden="true" id="particle-canvas"></canvas>
+<!-- HEADER -->
+<header class="site-header" id="top">
+<div class="container nav-container">
+<a class="brand" href="../index.html">
+<span class="brand-mark">JS<span>L</span></span>
+<span class="brand-name">JSLearnia</span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation" class="menu-toggle" id="menu-toggle">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<nav class="primary-nav" id="primary-nav">
+<a class="nav-link" href="../index.html">
+                    Home
+                </a>
+<a class="nav-link active" href="index.html">
+                    Helpful Articles
+                </a>
+<div class="nav-dropdown">
+<a class="nav-link" href="../programming/index.html">
+                        Programming <span class="chevron">⌄</span>
+</a>
+<div class="dropdown-panel">
+<a href="../programming/python.html">Python</a>
+<a href="../programming/sql.html">SQL</a>
+</div>
+</div>
+<a class="nav-link" href="../resources/index.html">
+                    Free Resources
+                </a>
+<a class="nav-link" href="../useful-codes/index.html">
+                    Useful Codes
+                </a>
+<a class="nav-link" href="../pages/about.html">
+                    About
+                </a>
+<a class="nav-cta" href="../pages/contact.html">
+                    Contact <span>↗</span>
+</a>
+</nav>
+</div>
+</header>
+<main class="article-page-main">
+<!-- TEMPLATE REMINDER -->
+<div class="container">
+
+</div>
+<!-- ARTICLE HEADER -->
+<section class="article-heading-section container">
+<div class="breadcrumb">
+<a href="../index.html">Home</a>
+<span>/</span>
+<a href="index.html">Helpful Articles</a>
+<span>/</span>
+<span>Practical Guide</span>
+</div>
+<div class="article-heading-content">
+<span class="article-category-label">PRACTICAL GUIDE</span>
+<h1>How to Publish a Static Website with GitHub Pages</h1>
+<p class="article-subtitle">Use a GitHub repository to publish a static website, then verify its pages, assets and deployment settings.</p>
+<!-- ARTICLE INFORMATION -->
+<div class="article-meta">
+<span class="meta-author">◉ Jiyash Yadav</span>
+<span class="meta-item">◷ Published: <time datetime="2026-12-29">2026-12-29</time></span>
+<span class="meta-item">↻ Updated: <time datetime="2026-12-29">2026-12-29</time></span>
+<span class="meta-item">8 min read</span>
+</div>
+</div>
+</section>
+<!-- ARTICLE COVER IMAGE -->
+<!--
+        Add an image to the images folder and replace
+        the image path and alternative text below.
+
+        Remove this complete figure if you do not need
+        a cover image.
+        -->
+
+<!-- ARTICLE BODY -->
+<section class="container article-layout">
+<!-- MAIN ARTICLE CONTENT -->
+<article class="article-body"><section id="introduction"><h2>Introduction</h2><p>GitHub Pages can host static websites directly from a GitHub repository. It is suitable for sites built from HTML, CSS, JavaScript and static assets. It does not run server-side application code such as PHP or a custom Node.js backend.</p></section><section id="section-one"><h2>Prepare your repository</h2><p>Place the website files in the repository location that you plan to publish. For a root-based deployment, the published folder should contain index.html at its top level, alongside the CSS, JavaScript, images and other page folders. Keep relative paths consistent with that structure.</p></section><section id="section-two"><h2>Configure GitHub Pages</h2><p>Open the repository settings and choose Pages. Under the build and deployment settings, select deployment from a branch, choose the branch containing your site, and select the appropriate folder, commonly the repository root. Save the settings and wait for the deployment to complete. GitHub may show the published address in the Pages settings.</p></section><section id="code-example"><h2>Check a published asset</h2><p>After deployment, open the site and test a stylesheet directly. Replace the example address below with your actual GitHub Pages URL. A successful response should display the CSS source rather than a 404 page.</p><div class="article-code-heading"><span>CODE EXAMPLE</span><span>URL CHECK</span></div><pre><code>https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/css/style.css</code></pre><p>If the stylesheet URL returns 404, check the repository name, deployment folder, filename capitalization and relative path. GitHub Pages URLs can include the repository name as a path segment for project sites.</p></section><section id="conclusion"><h2>Conclusion</h2><p>A reliable GitHub Pages deployment depends on a correct repository structure and working asset paths. After publishing, test the homepage, nested pages, CSS, JavaScript and images from the live address. Recheck the deployment after changing repository settings or moving files.</p></section><div class="article-tags-area"><strong>Topics:</strong><span>GitHub Pages</span><span>HTML</span><span>Deployment</span></div><div class="article-feedback"><h3>Was this article helpful?</h3><p>Your feedback helps improve the quality of JSLearnia articles.</p><a href="../pages/contact.html">Share your feedback ↗</a></div></article>
+<!-- ARTICLE SIDEBAR -->
+<aside class="article-sidebar">
+<div class="sidebar-box"><h3>In this article</h3><a href="#introduction">Introduction</a><a href="#section-one">Prepare your repository</a><a href="#section-two">Configure GitHub Pages</a><a href="#code-example">Check a published asset</a><a href="#conclusion">Conclusion</a></div>
+<div class="sidebar-box sidebar-author">
+<div class="sidebar-author-icon">
+                        J
+                    </div>
+<h3>About the Author</h3>
+<p>Jiyash Yadav founded JSLearnia to make technology knowledge more accessible, understandable and useful.</p>
+<a href="../pages/about.html">
+                        Learn more ↗
+                    </a>
+</div>
+</aside>
+</section>
+<!-- RELATED ARTICLES -->
+<section class="container related-articles">
+<div class="eyebrow">
+                CONTINUE EXPLORING
+            </div>
+<h2>
+
+                Related
+
+                <span class="gradient-text">
+                    Articles.
+                </span>
+</h2>
+<p>Explore more practical learning material in the JSLearnia article library.</p>
+<a class="button button-secondary" href="index.html">
+
+                Explore All Articles <span>↗</span>
+</a>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="site-footer">
+<div class="container footer-main">
+<div class="footer-brand">
+<a class="brand" href="../index.html">
+<span class="brand-mark">JS<span>L</span></span>
+<span class="brand-name">JSLearnia</span>
+</a>
+<p>
+
+                    Understand technology.
+                    Put it to work.
+
+                    A place for practical articles,
+                    programming knowledge and
+                    useful digital resources.
+
+                </p>
+<a class="footer-social" href="../pages/contact.html#linkedin">
+
+                    Connect on LinkedIn <span>↗</span>
+</a>
+</div>
+<div class="footer-column">
+<h3>Explore</h3>
+<a href="index.html">Helpful Articles</a>
+<a href="../programming/index.html">Programming</a>
+<a href="../programming/python.html">Python</a>
+<a href="../programming/sql.html">SQL</a>
+<a href="../resources/index.html">Free Resources</a>
+<a href="../useful-codes/index.html">Useful Codes</a>
+</div>
+<div class="footer-column">
+<h3>JSLearnia</h3>
+<a href="../pages/about.html">About</a>
+<a href="../pages/author-notes.html">Author Notes</a>
+<a href="../pages/contact.html">Contact</a>
+<a href="../pages/faq.html">Frequently Asked Questions</a>
+<a href="../pages/sitemap.html">Sitemap</a>
+</div>
+<div class="footer-column">
+<h3>Information</h3>
+<a href="../pages/privacy.html">Privacy Policy</a>
+<a href="../pages/terms.html">Terms of Use</a>
+<a href="../pages/disclaimer.html">Disclaimer</a>
+<a href="../pages/report-issue.html">Report an Issue</a>
+</div>
+</div>
+<div class="container footer-bottom">
+<span>
+                © <span id="current-year">2026</span>
+                JSLearnia. All rights reserved.
+            </span>
+<a href="#top">Back to top ↑</a>
+<span class="footer-note">
+                Built for curious minds.
+            </span>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jiyashyadav977-dot.github.io/JSLearnia/sitemap.xml

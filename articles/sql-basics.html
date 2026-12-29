@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- REPLACE THESE DETAILS FOR EVERY ARTICLE -->
+<meta name="description" content="Learn SQL from scratch, including databases, tables, queries, filtering, sorting, and essential SQL commands with practical examples.">
+<meta content="#090b1a" name="theme-color"/>
+<title>SQL Basics: A Practical Beginner’s Guide | JSLearnia</title>
+<!-- SHARED STYLES -->
+<link href="../css/style.css" rel="stylesheet"/>
+<link href="../css/article-page.css" rel="stylesheet"/>
+<!-- SHARED JAVASCRIPT -->
+<script defer="" src="../js/script.js"></script>
+
+<meta content="Jiyash Yadav" name="author"/><link href="https://jiyashyadav977-dot.github.io/JSLearnia/articles/sql-basics.html" rel="canonical"/><meta content="article" property="og:type"/><meta content="JSLearnia" property="og:site_name"/><meta content="SQL Basics: A Practical Beginner’s Guide" property="og:title"/><meta content="Understand what SQL is, how relational databases store information, and how SELECT, WHERE and ORDER BY help retrieve data." property="og:description"/><meta content="https://jiyashyadav977-dot.github.io/JSLearnia/articles/sql-basics.html" property="og:url"/><meta content="summary" name="twitter:card"/><meta content="SQL Basics: A Practical Beginner’s Guide" name="twitter:title"/><meta content="Understand what SQL is, how relational databases store information, and how SELECT, WHERE and ORDER BY help retrieve data." name="twitter:description"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "SQL Basics: A Practical Beginner’s Guide", "description": "Understand what SQL is, how relational databases store information, and how SELECT, WHERE and ORDER BY help retrieve data.", "datePublished": "2026-12-29", "dateModified": "2026-12-29", "author": {"@type": "Person", "name": "Jiyash Yadav"}, "publisher": {"@type": "Organization", "name": "JSLearnia"}, "mainEntityOfPage": "https://jiyashyadav977-dot.github.io/JSLearnia/articles/sql-basics.html"}</script></head>
+<body>
+<div aria-hidden="true" class="ambient ambient-one"></div>
+<div aria-hidden="true" class="ambient ambient-two"></div>
+<canvas aria-hidden="true" id="particle-canvas"></canvas>
+<!-- HEADER -->
+<header class="site-header" id="top">
+<div class="container nav-container">
+<a class="brand" href="../index.html">
+<span class="brand-mark">JS<span>L</span></span>
+<span class="brand-name">JSLearnia</span>
+</a>
+<button aria-controls="primary-nav" aria-expanded="false" aria-label="Open navigation" class="menu-toggle" id="menu-toggle">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<nav class="primary-nav" id="primary-nav">
+<a class="nav-link" href="../index.html">
+                    Home
+                </a>
+<a class="nav-link active" href="index.html">
+                    Helpful Articles
+                </a>
+<div class="nav-dropdown">
+<a class="nav-link" href="../programming/index.html">
+                        Programming <span class="chevron">⌄</span>
+</a>
+<div class="dropdown-panel">
+<a href="../programming/python.html">Python</a>
+<a href="../programming/sql.html">SQL</a>
+</div>
+</div>
+<a class="nav-link" href="../resources/index.html">
+                    Free Resources
+                </a>
+<a class="nav-link" href="../useful-codes/index.html">
+                    Useful Codes
+                </a>
+<a class="nav-link" href="../pages/about.html">
+                    About
+                </a>
+<a class="nav-cta" href="../pages/contact.html">
+                    Contact <span>↗</span>
+</a>
+</nav>
+</div>
+</header>
+<main class="article-page-main">
+<!-- TEMPLATE REMINDER -->
+<div class="container">
+
+</div>
+<!-- ARTICLE HEADER -->
+<section class="article-heading-section container">
+<div class="breadcrumb">
+<a href="../index.html">Home</a>
+<span>/</span>
+<a href="index.html">Helpful Articles</a>
+<span>/</span>
+<span>Beginner Guide</span>
+</div>
+<div class="article-heading-content">
+<span class="article-category-label">BEGINNER GUIDE</span>
+<h1>SQL Basics: A Practical Beginner’s Guide</h1>
+<p class="article-subtitle">Learn the purpose of SQL and the essential query structure used to retrieve information from relational databases.</p>
+<!-- ARTICLE INFORMATION -->
+<div class="article-meta">
+<span class="meta-author">◉ Jiyash Yadav</span>
+<span class="meta-item">◷ Published: <time datetime="2026-12-29">2026-12-29</time></span>
+<span class="meta-item">↻ Updated: <time datetime="2026-12-29">2026-12-29</time></span>
+<span class="meta-item">7 min read</span>
+</div>
+</div>
+</section>
+<!-- ARTICLE COVER IMAGE -->
+<!--
+        Add an image to the images folder and replace
+        the image path and alternative text below.
+
+        Remove this complete figure if you do not need
+        a cover image.
+        -->
+
+<!-- ARTICLE BODY -->
+<section class="container article-layout">
+<!-- MAIN ARTICLE CONTENT -->
+<article class="article-body"><section id="introduction"><h2>Introduction</h2><p>SQL stands for Structured Query Language. It is commonly used to define, retrieve and modify data in relational database systems. If you need to find customers, orders, products or other structured records, SQL provides a standard way to ask the database for that information.</p></section><section id="section-one"><h2>What is a relational database?</h2><p>A relational database organises information into tables. A table contains columns, which describe attributes, and rows, which represent records. Tables can be related through keys, allowing information to be connected without storing every detail in one large table.</p></section><section id="section-two"><h2>Three SQL clauses to learn first</h2><p>SELECT specifies the columns to return. FROM identifies the table to read. WHERE filters rows according to a condition. ORDER BY sorts the resulting rows. These clauses form a useful foundation for reading and writing everyday queries.</p></section><section id="code-example"><h2>A simple SELECT query</h2><p>Imagine a table named products with columns named product_name and price. This query returns the names and prices of products that cost less than 50, sorted from lowest to highest price.</p><div class="article-code-heading"><span>CODE EXAMPLE</span><span>SQL</span></div><pre><code>SELECT product_name, price
+FROM products
+WHERE price &lt; 50
+ORDER BY price ASC;</code></pre><p>The query returns only the selected columns, filters rows with WHERE, and sorts the results in ascending price order. The table and column names must match your database schema.</p></section><section id="conclusion"><h2>Conclusion</h2><p>SQL helps you work with structured data by expressing what information you need. Begin with SELECT, FROM, WHERE and ORDER BY. Then practise joins, grouping and data modification in a safe learning database.</p></section><div class="article-tags-area"><strong>Topics:</strong><span>SQL</span><span>Databases</span><span>Beginners</span></div><div class="article-feedback"><h3>Was this article helpful?</h3><p>Your feedback helps improve the quality of JSLearnia articles.</p><a href="../pages/contact.html">Share your feedback ↗</a></div></article>
+<!-- ARTICLE SIDEBAR -->
+<aside class="article-sidebar">
+<div class="sidebar-box"><h3>In this article</h3><a href="#introduction">Introduction</a><a href="#section-one">What is a relational database?</a><a href="#section-two">Three SQL clauses to learn first</a><a href="#code-example">A simple SELECT query</a><a href="#conclusion">Conclusion</a></div>
+<div class="sidebar-box sidebar-author">
+<div class="sidebar-author-icon">
+                        J
+                    </div>
+<h3>About the Author</h3>
+<p>Jiyash Yadav founded JSLearnia to make technology knowledge more accessible, understandable and useful.</p>
+<a href="../pages/about.html">
+                        Learn more ↗
+                    </a>
+</div>
+</aside>
+</section>
+<!-- RELATED ARTICLES -->
+<section class="container related-articles">
+<div class="eyebrow">
+                CONTINUE EXPLORING
+            </div>
+<h2>
+
+                Related
+
+                <span class="gradient-text">
+                    Articles.
+                </span>
+</h2>
+<p>Explore more practical learning material in the JSLearnia article library.</p>
+<a class="button button-secondary" href="index.html">
+
+                Explore All Articles <span>↗</span>
+</a>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="site-footer">
+<div class="container footer-main">
+<div class="footer-brand">
+<a class="brand" href="../index.html">
+<span class="brand-mark">JS<span>L</span></span>
+<span class="brand-name">JSLearnia</span>
+</a>
+<p>
+
+                    Understand technology.
+                    Put it to work.
+
+                    A place for practical articles,
+                    programming knowledge and
+                    useful digital resources.
+
+                </p>
+<a class="footer-social" href="../pages/contact.html#linkedin">
+
+                    Connect on LinkedIn <span>↗</span>
+</a>
+</div>
+<div class="footer-column">
+<h3>Explore</h3>
+<a href="index.html">Helpful Articles</a>
+<a href="../programming/index.html">Programming</a>
+<a href="../programming/python.html">Python</a>
+<a href="../programming/sql.html">SQL</a>
+<a href="../resources/index.html">Free Resources</a>
+<a href="../useful-codes/index.html">Useful Codes</a>
+</div>
+<div class="footer-column">
+<h3>JSLearnia</h3>
+<a href="../pages/about.html">About</a>
+<a href="../pages/author-notes.html">Author Notes</a>
+<a href="../pages/contact.html">Contact</a>
+<a href="../pages/faq.html">Frequently Asked Questions</a>
+<a href="../pages/sitemap.html">Sitemap</a>
+</div>
+<div class="footer-column">
+<h3>Information</h3>
+<a href="../pages/privacy.html">Privacy Policy</a>
+<a href="../pages/terms.html">Terms of Use</a>
+<a href="../pages/disclaimer.html">Disclaimer</a>
+<a href="../pages/report-issue.html">Report an Issue</a>
+</div>
+</div>
+<div class="container footer-bottom">
+<span>
+                © <span id="current-year">2026</span>
+                JSLearnia. All rights reserved.
+            </span>
+<a href="#top">Back to top ↑</a>
+<span class="footer-note">
+                Built for curious minds.
+            </span>
+</div>
+</footer>
+</body>
+</html>
