@@ -439,3 +439,42 @@ document.addEventListener('keydown', function (event) {
         }
     }
 });
+
+/* Click feedback: subtle ripple on buttons and interactive cards. */
+if (!prefersReducedMotion) {
+    document.querySelectorAll('a.button, button, .nav-cta, .feature-card, .language-card, .social-link').forEach((element) => {
+        element.classList.add('click-ripple');
+        element.addEventListener('click', (event) => {
+            const rect = element.getBoundingClientRect();
+            element.style.setProperty('--ripple-x', `${event.clientX - rect.left}px`);
+            element.style.setProperty('--ripple-y', `${event.clientY - rect.top}px`);
+            element.classList.remove('is-rippling');
+            void element.offsetWidth;
+            element.classList.add('is-rippling');
+            window.setTimeout(() => element.classList.remove('is-rippling'), 600);
+        });
+    });
+}
+
+
+/* =========================================
+   5. SITE THEME OPTIONS
+========================================= */
+(function initSiteTheme() {
+    const themeSelect = document.getElementById("theme-select");
+    const allowedThemes = ["midnight", "ocean", "light"];
+    let savedTheme = "midnight";
+    try {
+        const storedTheme = window.localStorage.getItem("jslearnia-theme");
+        if (allowedThemes.includes(storedTheme)) savedTheme = storedTheme;
+    } catch (error) { /* Storage may be unavailable; use the default theme. */ }
+    document.body.dataset.theme = savedTheme;
+    if (themeSelect) {
+        themeSelect.value = savedTheme;
+        themeSelect.addEventListener("change", () => {
+            const nextTheme = allowedThemes.includes(themeSelect.value) ? themeSelect.value : "midnight";
+            document.body.dataset.theme = nextTheme;
+            try { window.localStorage.setItem("jslearnia-theme", nextTheme); } catch (error) { /* Theme still applies for this page view. */ }
+        });
+    }
+})();

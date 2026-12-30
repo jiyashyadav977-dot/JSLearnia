@@ -34,3 +34,13 @@
 @media(max-width:800px){.page-grid{grid-template-columns:1fr 1fr}.page-main{padding-top:48px}.page-panel,.page-card{padding:23px}}
 @media(max-width:560px){.page-grid{grid-template-columns:1fr}.page-hero h1{letter-spacing:-1.2px}.page-lead{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.page-card{transition:none}.page-card:hover{transform:none}}
+
+
+/* Contact profile links */
+.social-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
+.social-link{display:flex;align-items:center;gap:14px;min-width:0;padding:16px;border:1px solid var(--line);border-radius:15px;background:rgba(34,44,75,.7)}
+.social-link:hover{transform:translateY(-3px);border-color:rgba(84,227,224,.45);box-shadow:0 12px 30px rgba(0,0,0,.16)}
+.social-logo{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;border-radius:13px;color:#fff;font-weight:900;font-size:20px;letter-spacing:-1px}
+.gmail-logo{background:#d94b3d}.linkedin-logo{background:#0a66c2;font-family:Arial,sans-serif}.blogger-logo{background:#f57d00}.facebook-logo{background:#1877f2;font-family:Arial,sans-serif;font-size:27px}.instagram-logo{background:linear-gradient(135deg,#7655c9,#e04477,#f5a33b);font-size:29px}.github-logo{background:#242938;font-size:14px;letter-spacing:0}
+.social-link>span:nth-child(2){display:flex;flex-direction:column;min-width:0;gap:2px}.social-link strong{font-size:14px}.social-link small{font-size:11px;color:var(--muted);overflow-wrap:anywhere}.social-link>b{margin-left:auto;color:var(--cyan)}
+@media(max-width:600px){.social-grid{grid-template-columns:1fr}.social-link{padding:13px}}
