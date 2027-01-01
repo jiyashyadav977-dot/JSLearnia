@@ -16,6 +16,10 @@
 .launch-card:nth-child(5) .launch-icon { background: linear-gradient(125deg, #4a347f, #164b83); }
 
 /* Topic-matched visual headers for Digital Automation Hub cards. */
-.launch-card-image{display:block;width:calc(100% + 3rem);height:142px;flex:0 0 142px;object-fit:cover;margin:-1.5rem -1.5rem .15rem;border-radius:19px 19px 12px 12px;border-bottom:1px solid rgba(160,185,255,.22);background:linear-gradient(125deg,#30217b,#075b9b)}
+.launch-card-image{display:block;width:calc(100% + 3rem);height:142px;flex:0 0 142px;object-fit:cover;margin:0 -1.5rem .15rem;border-radius:13px;border-bottom:1px solid rgba(160,185,255,.22);background:linear-gradient(125deg,#30217b,#075b9b)}
 .launch-card:hover .launch-card-image{filter:saturate(1.08);}
 @media(max-width:600px){.launch-card-image{height:132px;flex-basis:132px}}
+
+/* Fix: keep Digital Automation Hub card numbers above their images. */
+#hub-cards .hub-number{position:relative;z-index:1;display:block;line-height:1.4;margin-bottom:.1rem}
+#hub-cards .launch-card-image{position:relative;z-index:0}
