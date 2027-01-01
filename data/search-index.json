@@ -1,0 +1,728 @@
+[
+  {
+    "title": "JSLearnia | Technology, Programming & Learning Resources",
+    "description": "Learn technology through practical articles, Python and SQL tutorials, useful code examples and free digital resources from JSLearnia.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/"
+  },
+  {
+    "title": "Python Learning | JSLearnia",
+    "description": "Explore Python programming fundamentals, data structures, functions, automation, libraries and practical applications on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "python"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/python.html"
+  },
+  {
+    "title": "SQL Learning | JSLearnia",
+    "description": "Explore SQL learning topics on JSLearnia, including database fundamentals, queries, joins, aggregation, PostgreSQL and practical database concepts.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "sql"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/sql.html"
+  },
+  {
+    "title": "Helpful Articles | JSLearnia",
+    "description": "Explore technology news, troubleshooting solutions, how-to guides, industry FAQs, insights and reviews on JSLearnia.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/articles/index.html"
+  },
+  {
+    "title": "How to Publish a Static Website with GitHub Pages | JSLearnia",
+    "description": "A step-by-step overview of publishing a static HTML, CSS and JavaScript website with GitHub Pages and checking the deployed files.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "publish static website github pages"
+    ],
+    "code": "https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/css/style.css",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/articles/publish-static-website-github-pages.html"
+  },
+  {
+    "title": "What Is Python? A Beginner-Friendly Introduction | JSLearnia",
+    "description": "Learn what Python is, what it is used for, why beginners choose it, and how to write your first simple Python program.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "what is python"
+    ],
+    "code": "print(\"Hello, JSLearnia!\")",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/articles/what-is-python.html"
+  },
+  {
+    "title": "SQL Basics: A Practical Beginner’s Guide | JSLearnia",
+    "description": "Learn SQL from scratch, including databases, tables, queries, filtering, sorting, and essential SQL commands with practical examples.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "sql basics"
+    ],
+    "code": "SELECT product_name, price\nFROM products\nWHERE price < 50\nORDER BY price ASC;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/articles/sql-basics.html"
+  },
+  {
+    "title": "Digital Automation Hub | JSLearnia",
+    "description": "Explore Python tutorials, automation scripts, SQL, Excel automation, APIs, CMD and practical digital tools on JSLearnia.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/index.html"
+  },
+  {
+    "title": "Python Learning | JSLearnia",
+    "description": "Explore Python programming fundamentals, data structures, functions, automation, libraries and practical applications on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "python"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/python.html"
+  },
+  {
+    "title": "SQL Learning | JSLearnia",
+    "description": "Explore SQL learning topics on JSLearnia, including database fundamentals, queries, joins, aggregation, PostgreSQL and practical database concepts.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "sql"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/sql.html"
+  },
+  {
+    "title": "Conditional Statements | PYTHON | JSLearnia",
+    "description": "Learn Conditional Statements with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "conditional statements"
+    ],
+    "code": "score = 82\nif score >= 80:\n    print(\"Great work\")\nelif score >= 50:\n    print(\"Keep practising\")\nelse:\n    print(\"Try again\")",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/conditional-statements.html"
+  },
+  {
+    "title": "Strings and String Methods | PYTHON | JSLearnia",
+    "description": "Learn Strings and String Methods with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "strings and string methods"
+    ],
+    "code": "message = \"Learn Python\"\nprint(message.lower())\nprint(message.replace(\"Python\", \"SQL\"))\nprint(message[0:5])",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/strings-and-string-methods.html"
+  },
+  {
+    "title": "Working with APIs and Web Data | PYTHON | JSLearnia",
+    "description": "Learn Working with APIs and Web Data with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "working with apis and web data"
+    ],
+    "code": "requests python -m pip install requests import requests\n\nurl = \"https://jsonplaceholder.typicode.com/todos/1\"\n\ntry:\n    response = requests.get(url, timeout=10)\n    response.raise_for_status()\n    data = response.json()\n    print(data)\nexcept requests.exceptions.Timeout:\n    print(\"The request timed out.\")\nexcept requests.exceptions.HTTPError as error:\n    print(f\"HTTP error: {error}\")\nexcept requests.exceptions.RequestException as error:\n    print(f\"Request failed: {error}\")\nexcept ValueError:\n    print(\"The response was not valid JSON.\") requests.get() timeout=10 raise_for_status() response.json() requests",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/working-with-apis-and-web-data.html"
+  },
+  {
+    "title": "Operators and Expressions | PYTHON | JSLearnia",
+    "description": "Learn Operators and Expressions with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "operators and expressions"
+    ],
+    "code": "total = 12 + 5\nremainder = 12 % 5\nprint(total, remainder)",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/operators-and-expressions.html"
+  },
+  {
+    "title": "File Handling | PYTHON | JSLearnia",
+    "description": "Learn File Handling with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "file handling"
+    ],
+    "code": "from pathlib import Path\npath = Path(\"notes.txt\")\npath.write_text(\"Keep learning\\n\", encoding=\"utf-8\")\nprint(path.read_text(encoding=\"utf-8\"))",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/file-handling.html"
+  },
+  {
+    "title": "Loops and Iteration | PYTHON | JSLearnia",
+    "description": "Learn Loops and Iteration with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "loops and iteration"
+    ],
+    "code": "for number in range(1, 4):\n    print(number)\n\ncount = 3\nwhile count > 0:\n    count -= 1",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/loops-and-iteration.html"
+  },
+  {
+    "title": "Modules and Packages | PYTHON | JSLearnia",
+    "description": "Learn Modules and Packages with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "modules and packages"
+    ],
+    "code": "from pathlib import Path\nprint(Path.cwd())",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/modules-and-packages.html"
+  },
+  {
+    "title": "Python Libraries and Practical Applications | PYTHON | JSLearnia",
+    "description": "Learn Python Libraries and Practical Applications with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "python libraries and practical applications"
+    ],
+    "code": "from collections import Counter\nwords = [\"learn\", \"build\", \"learn\"]\nprint(Counter(words))",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/python-libraries-and-practical-applications.html"
+  },
+  {
+    "title": "Python for File and Task Automation | PYTHON | JSLearnia",
+    "description": "Learn Python for File and Task Automation with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "python for file and task automation"
+    ],
+    "code": "from pathlib import Path\nfor file in Path(\"reports\").glob(\"*.txt\"):\n    text = file.read_text(encoding=\"utf-8\")\n    print(file.name, len(text))",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/python-for-file-and-task-automation.html"
+  },
+  {
+    "title": "Your First Python Program | PYTHON | JSLearnia",
+    "description": "Learn Your First Python Program with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "your first python program"
+    ],
+    "code": "print(\"Hello, JSLearnia!\")",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/your-first-python-program.html"
+  },
+  {
+    "title": "Lists, Tuples, Sets and Dictionaries | PYTHON | JSLearnia",
+    "description": "Learn Lists, Tuples, Sets and Dictionaries with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "lists tuples sets and dictionaries"
+    ],
+    "code": "skills = [\"Python\", \"SQL\"]\nprofile = {\"name\": \"Mira\", \"level\": \"beginner\"}\nskills.append(\"Git\")\nprint(skills)\nprint(profile[\"name\"])",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/lists-tuples-sets-and-dictionaries.html"
+  },
+  {
+    "title": "Object-Oriented Programming | PYTHON | JSLearnia",
+    "description": "Learn Object-Oriented Programming with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "object oriented programming"
+    ],
+    "code": "class Learner:\n    def __init__(self, name):\n        self.name = name\n\n    def introduce(self):\n        return f\"I am {self.name}\"\n\nprint(Learner(\"Mira\").introduce())",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/object-oriented-programming.html"
+  },
+  {
+    "title": "Python Installation and Setup | PYTHON | JSLearnia",
+    "description": "Learn Python Installation and Setup with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "python installation and setup"
+    ],
+    "code": "python --version",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/python-installation-and-setup.html"
+  },
+  {
+    "title": "Exception Handling | PYTHON | JSLearnia",
+    "description": "Learn Exception Handling with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "exception handling"
+    ],
+    "code": "try:\n    number = int(\"42\")\nexcept ValueError as error:\n    print(\"Invalid number:\", error)\nelse:\n    print(number)",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/exception-handling.html"
+  },
+  {
+    "title": "Functions in Python | PYTHON | JSLearnia",
+    "description": "Learn Functions in Python with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "functions in python"
+    ],
+    "code": "def greet(name):\n    return f\"Hello, {name}!\"\n\nprint(greet(\"Mira\"))",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/functions-in-python.html"
+  },
+  {
+    "title": "Variables and Data Types | PYTHON | JSLearnia",
+    "description": "Learn Variables and Data Types with a practical PYTHON lesson, example and practice task on JSLearnia.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "variables and data types"
+    ],
+    "code": "name = \"Mira\"\nage = 21\nprice = 19.5\nis_learning = True\nprint(name, age, price, is_learning)",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/python/variables-and-data-types.html"
+  },
+  {
+    "title": "Subqueries | SQL | JSLearnia",
+    "description": "Learn Subqueries with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "subqueries"
+    ],
+    "code": "SELECT name\nFROM learners\nWHERE learner_id IN (\n  SELECT learner_id FROM enrolments\n);",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/subqueries.html"
+  },
+  {
+    "title": "Introduction to Databases | SQL | JSLearnia",
+    "description": "Learn Introduction to Databases with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "introduction to databases"
+    ],
+    "code": "CREATE TABLE learners (\n  learner_id INTEGER PRIMARY KEY,\n  name VARCHAR(100) NOT NULL\n);",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/introduction-to-databases.html"
+  },
+  {
+    "title": "Transactions and PostgreSQL Practice | SQL | JSLearnia",
+    "description": "Learn Transactions and PostgreSQL Practice with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "transactions and postgresql practice"
+    ],
+    "code": "BEGIN;\nUPDATE accounts SET balance = balance - 10 WHERE id = 1;\nUPDATE accounts SET balance = balance + 10 WHERE id = 2;\nCOMMIT;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/transactions-and-postgresql-practice.html"
+  },
+  {
+    "title": "Introduction to SQL | SQL | JSLearnia",
+    "description": "Learn Introduction to SQL with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "introduction to sql"
+    ],
+    "code": "SELECT name\nFROM learners;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/introduction-to-sql.html"
+  },
+  {
+    "title": "WHERE Conditions and Filtering | SQL | JSLearnia",
+    "description": "Learn WHERE Conditions and Filtering with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "where conditions and filtering"
+    ],
+    "code": "SELECT name\nFROM learners\nWHERE learner_id > 10 AND name IS NOT NULL;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/where-conditions-and-filtering.html"
+  },
+  {
+    "title": "CASE Expressions | SQL | JSLearnia",
+    "description": "Learn CASE Expressions with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "case expressions"
+    ],
+    "code": "SELECT name,\n  CASE WHEN score >= 80 THEN 'Strong'\n       WHEN score >= 50 THEN 'Developing'\n       ELSE 'Needs practice' END AS band\nFROM results;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/case-expressions.html"
+  },
+  {
+    "title": "Views and Indexes | SQL | JSLearnia",
+    "description": "Learn Views and Indexes with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "views and indexes"
+    ],
+    "code": "CREATE VIEW active_learners AS\nSELECT learner_id, name\nFROM learners\nWHERE active = TRUE;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/views-and-indexes.html"
+  },
+  {
+    "title": "SQL Joins | SQL | JSLearnia",
+    "description": "Learn SQL Joins with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "sql joins"
+    ],
+    "code": "SELECT l.name, e.course_id\nFROM learners AS l\nINNER JOIN enrolments AS e\n  ON e.learner_id = l.learner_id;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/sql-joins.html"
+  },
+  {
+    "title": "Creating and Managing Tables | SQL | JSLearnia",
+    "description": "Learn Creating and Managing Tables with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "creating and managing tables"
+    ],
+    "code": "CREATE TABLE courses (\n  course_id INTEGER PRIMARY KEY,\n  title VARCHAR(120) NOT NULL\n);",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/creating-and-managing-tables.html"
+  },
+  {
+    "title": "Window Functions | SQL | JSLearnia",
+    "description": "Learn Window Functions with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "window functions"
+    ],
+    "code": "SELECT learner_id, score,\n  RANK() OVER (ORDER BY score DESC) AS score_rank\nFROM results;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/window-functions.html"
+  },
+  {
+    "title": "Inserting Updating and Deleting Data | SQL | JSLearnia",
+    "description": "Learn Inserting Updating and Deleting Data with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "inserting updating and deleting data"
+    ],
+    "code": "INSERT INTO learners (learner_id, name)\nVALUES (1, 'Mira');\n\nUPDATE learners\nSET name = 'Mira K.'\nWHERE learner_id = 1;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/inserting-updating-and-deleting-data.html"
+  },
+  {
+    "title": "Keys and Constraints | SQL | JSLearnia",
+    "description": "Learn Keys and Constraints with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "keys and constraints"
+    ],
+    "code": "CREATE TABLE enrolments (\n  learner_id INTEGER NOT NULL,\n  course_id INTEGER NOT NULL,\n  PRIMARY KEY (learner_id, course_id),\n  FOREIGN KEY (learner_id) REFERENCES learners(learner_id)\n);",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/keys-and-constraints.html"
+  },
+  {
+    "title": "Aggregate Functions | SQL | JSLearnia",
+    "description": "Learn Aggregate Functions with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "aggregate functions"
+    ],
+    "code": "SELECT COUNT(*) AS learner_count,\n       AVG(score) AS average_score\nFROM results;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/aggregate-functions.html"
+  },
+  {
+    "title": "Sorting and Removing Duplicates | SQL | JSLearnia",
+    "description": "Learn Sorting and Removing Duplicates with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "sorting and removing duplicates"
+    ],
+    "code": "SELECT DISTINCT city\nFROM learners\nORDER BY city ASC;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/sorting-and-removing-duplicates.html"
+  },
+  {
+    "title": "GROUP BY and HAVING | SQL | JSLearnia",
+    "description": "Learn GROUP BY and HAVING with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "group by and having"
+    ],
+    "code": "SELECT course_id, COUNT(*) AS enrolments\nFROM enrolments\nGROUP BY course_id\nHAVING COUNT(*) >= 5;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/group-by-and-having.html"
+  },
+  {
+    "title": "SELECT Statement | SQL | JSLearnia",
+    "description": "Learn SELECT Statement with a practical SQL lesson, example and practice task on JSLearnia.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "select statement"
+    ],
+    "code": "SELECT learner_id, name\nFROM learners;",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/programming/lessons/sql/select-statement.html"
+  },
+  {
+    "title": "Documentation & Code Library | JSLearnia",
+    "description": "Browse JSLearnia documentation by category.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/index.html"
+  },
+  {
+    "title": "Python | JSLearnia",
+    "description": "Published Python learning path.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/python/index.html"
+  },
+  {
+    "title": "APIs | JSLearnia",
+    "description": "API learning material and integration examples.",
+    "category": "APIs",
+    "tags": [
+      "apis",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/apis/index.html"
+  },
+  {
+    "title": "Others | JSLearnia",
+    "description": "Additional verified code references and technology guides.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/others/index.html"
+  },
+  {
+    "title": "Excel | JSLearnia",
+    "description": "Excel automation documentation destination. Add verified Excel scripts here.",
+    "category": "Excel",
+    "tags": [
+      "excel",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/excel/index.html"
+  },
+  {
+    "title": "Automation | JSLearnia",
+    "description": "Automation examples and guides. Add verified scripts as individual entries.",
+    "category": "Automation",
+    "tags": [
+      "automation",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/automation/index.html"
+  },
+  {
+    "title": "SQL | JSLearnia",
+    "description": "Published SQL learning path and database lessons.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/sql/index.html"
+  },
+  {
+    "title": "Author Notes | JSLearnia",
+    "description": "Read the editorial approach behind JSLearnia, including its focus on clear explanations, practical examples, accuracy and content updates.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "author notes"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/pages/author-notes.html"
+  },
+  {
+    "title": "Report an Issue | JSLearnia",
+    "description": "Report broken links, technical problems, outdated information or content errors on the JSLearnia website.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "report issue"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/pages/report-issue.html"
+  },
+  {
+    "title": "Contact JSLearnia | Connect Online",
+    "description": "Connect with Jiyash Yadav through Gmail, LinkedIn, Blogger, Facebook, Instagram and GitHub.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "contact"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/pages/contact.html"
+  },
+  {
+    "title": "FAQs | JSLearnia",
+    "description": "Find answers to common questions about JSLearnia, its technology articles, Python and SQL learning topics, free resources and code examples.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "faq"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/pages/faq.html"
+  },
+  {
+    "title": "Disclaimer | JSLearnia",
+    "description": "Understand the educational, technical, financial and third-party information limitations that apply to content published on JSLearnia.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "disclaimer"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/pages/disclaimer.html"
+  },
+  {
+    "title": "Terms of Use | JSLearnia",
+    "description": "Read the terms for using JSLearnia educational articles, programming tutorials, code examples, downloadable materials and external links.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "terms"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/pages/terms.html"
+  },
+  {
+    "title": "About JSLearnia | Practical Technology Learning",
+    "description": "Learn about JSLearnia, a technology learning platform sharing practical articles, programming tutorials, free resources and useful code examples.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "about"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/pages/about.html"
+  },
+  {
+    "title": "Privacy Policy | JSLearnia",
+    "description": "Read the JSLearnia privacy policy covering information voluntarily provided, cookies, analytics, third-party links and policy updates.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "privacy"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/pages/privacy.html"
+  },
+  {
+    "title": "HTML Sitemap | JSLearnia",
+    "description": "Browse the JSLearnia website sitemap, including articles, programming tutorials, free resources, useful codes and information pages.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "sitemap"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/pages/sitemap.html"
+  },
+  {
+    "title": "Free Resources | JSLearnia",
+    "description": "Explore free Excel templates, PDF guides, learning materials, checklists and useful downloadable resources on JSLearnia.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "index"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/resources/index.html"
+  },
+  {
+    "title": "Code Library | JSLearnia",
+    "description": "Explore practical Python scripts, SQL queries, HTML, CSS, JavaScript examples and ready-to-use programming solutions on JSLearnia.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "index"
+    ],
+    "code": "name = \"JSLearnia\"\nprint(f\"Hello, {name}!\") number = 14\n\nif number % 2 == 0:\n    print(\"Even\")\nelse:\n    print(\"Odd\") numbers = [12, 7, 25, 9, 18]\nlargest = max(numbers)\n\nprint(f\"Largest number: {largest}\") from collections import Counter\n\nsentence = \"learn Python and practise Python\"\ncounts = Counter(sentence.lower().split())\n\nfor word, count in counts.items():\n    print(word, count) SELECT order_id, customer_id, order_date\nFROM orders\nWHERE order_date >= '2026-01-01'\nORDER BY order_date DESC; SELECT order_id, order_total\nFROM orders\nWHERE order_total >= 100\nORDER BY order_total DESC; SELECT customer_id,\n       SUM(order_total) AS total_spent\nFROM orders\nGROUP BY customer_id\nORDER BY total_spent DESC; SELECT c.customer_id, c.customer_name\nFROM customers AS c\nLEFT JOIN orders AS o\n    ON o.customer_id = c.customer_id\nWHERE o.order_id IS NULL; <a href=\"mailto:hello@example.com\">\n  Email the JSLearnia team\n</a> .card-grid {\n  display: grid;\n  grid-template-columns:\n    repeat(auto-fit, minmax(220px, 1fr));\n  gap: 1rem;\n} const values = [1, 2, 2, 3, 3, 4];\nconst uniqueValues = [...new Set(values)];\n\nconsole.log(uniqueValues); function isRequired(value) {\n  return value.trim().length > 0;\n}\n\nconsole.log(isRequired(\"JSLearnia\")); // true from pathlib import Path\n\nfile_path = Path(\"notes.txt\")\n\nwith file_path.open(encoding=\"utf-8\") as file:\n    content = file.read()\n\nprint(content) SELECT order_id,\n       order_total,\n       RANK() OVER (\n           ORDER BY order_total DESC\n       ) AS amount_rank\nFROM orders; @media (prefers-reduced-motion: reduce) {\n  *,\n  *::before,\n  *::after {\n    animation-duration: 0.01ms !important;\n    transition-duration: 0.01ms !important;\n  }\n} <img\n  src=\"images/learning-guide.webp\"\n  alt=\"A programming learning guide\"\n  width=\"1200\"\n  height=\"800\"\n  loading=\"lazy\">",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/useful-codes/index.html"
+  },
+  {
+    "title": "Python Documentation",
+    "description": "Browse JSLearnia Python documentation and verified references.",
+    "category": "Python",
+    "tags": [
+      "python",
+      "documentation"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/python/"
+  },
+  {
+    "title": "Automation Documentation",
+    "description": "Browse JSLearnia Automation documentation and verified references.",
+    "category": "Automation",
+    "tags": [
+      "automation",
+      "documentation"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/automation/"
+  },
+  {
+    "title": "SQL Documentation",
+    "description": "Browse JSLearnia SQL documentation and verified references.",
+    "category": "SQL",
+    "tags": [
+      "sql",
+      "documentation"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/sql/"
+  },
+  {
+    "title": "Excel Documentation",
+    "description": "Browse JSLearnia Excel documentation and verified references.",
+    "category": "Excel",
+    "tags": [
+      "excel",
+      "documentation"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/excel/"
+  },
+  {
+    "title": "APIs Documentation",
+    "description": "Browse JSLearnia APIs documentation and verified references.",
+    "category": "APIs",
+    "tags": [
+      "apis",
+      "documentation"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/apis/"
+  },
+  {
+    "title": "Others Documentation",
+    "description": "Browse JSLearnia Others documentation and verified references.",
+    "category": "Others",
+    "tags": [
+      "others",
+      "documentation"
+    ],
+    "code": "",
+    "url": "https://jiyashyadav977-dot.github.io/JSLearnia/docs/others/"
+  }
+]

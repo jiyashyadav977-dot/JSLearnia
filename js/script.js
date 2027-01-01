@@ -478,3 +478,41 @@ if (!prefersReducedMotion) {
         });
     }
 })();
+
+
+/* JSLearnia search shortcut: Ctrl/Cmd + K opens the Hub search. */
+document.addEventListener("DOMContentLoaded", () => {
+  const trigger = document.getElementById("global-search-trigger");
+  const hubSearch = document.getElementById("hub-search");
+  const hubLink = document.querySelector(".nav-dropdown > a");
+  function openHubSearch() {
+    if (hubSearch) { hubSearch.focus(); hubSearch.scrollIntoView({behavior: "smooth", block: "center"}); }
+    else if (hubLink) { window.location.href = new URL(hubLink.getAttribute("href"), window.location.href).href + "#hub-search"; }
+  }
+  trigger?.addEventListener("click", openHubSearch);
+  document.addEventListener("keydown", (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+      event.preventDefault(); openHubSearch();
+    }
+  });
+  if (window.location.hash === "#hub-search" && hubSearch) hubSearch.focus();
+});
+
+
+/* JSLearnia search shortcut: Ctrl/Cmd + K opens the Hub search. */
+document.addEventListener("DOMContentLoaded", () => {
+  const trigger = document.getElementById("global-search-trigger");
+  const hubSearch = document.getElementById("hub-search");
+  const hubUrl = new URL("programming/index.html", document.currentScript?.src || window.location.href);
+  function openHubSearch() {
+    if (hubSearch) { hubSearch.focus(); hubSearch.scrollIntoView({behavior: "smooth", block: "center"}); }
+    else { window.location.href = new URL("programming/index.html", window.location.href).href + "#hub-search"; }
+  }
+  trigger?.addEventListener("click", openHubSearch);
+  document.addEventListener("keydown", (event) => {
+    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+      event.preventDefault(); openHubSearch();
+    }
+  });
+  if (window.location.hash === "#hub-search" && hubSearch) hubSearch.focus();
+});
