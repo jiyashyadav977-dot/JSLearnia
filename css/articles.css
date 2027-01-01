@@ -976,3 +976,12 @@
     }
 
 }
+
+
+/* Helpful Articles category count badges and responsive filters. */
+.filter-button { display: inline-flex; align-items: center; gap: 8px; }
+.filter-button[hidden] { display: none !important; }
+.filter-count { display: inline-grid; place-items: center; min-width: 19px; height: 19px; padding: 0 5px; border-radius: 6px; background: rgba(155,108,255,.15); color: #d7c8ff; font: 10px "DM Mono", monospace; }
+.article-card[hidden] { display: none !important; }
+.article-results:empty { display: none; }
+@media (max-width: 760px) { .article-filter-area { gap: 7px; } .filter-button { padding: 9px 10px; font-size: 10px; } }

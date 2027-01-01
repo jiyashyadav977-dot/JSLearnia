@@ -1,259 +1,91 @@
-
 "use strict";
 
-/* =========================================
-   JSLearnia — ARTICLES PAGE
-========================================= */
-
+/* JSLearnia — Helpful Articles category filters and search. */
 document.addEventListener("DOMContentLoaded", () => {
-
     const searchInput = document.getElementById("article-search");
-
-    const clearButton = document.getElementById("clear-search");
-
-    const filterButtons = document.querySelectorAll(".filter-button");
-
-    const topicCards = document.querySelectorAll(".topic-card");
-
-    const articleCards = document.querySelectorAll(".article-card");
-
-    const articleCount = document.getElementById("article-count");
-
+    const filterButtons = [...document.querySelectorAll(".filter-button")];
+    const cards = [...document.querySelectorAll(".article-card")];
+    const countLabel = document.getElementById("article-count");
+    const results = document.getElementById("article-results");
     const emptyState = document.getElementById("article-empty-state");
-
     const emptyHeading = document.getElementById("empty-heading");
-
     const emptyDescription = document.getElementById("empty-description");
+    if (!results) return;
 
-    const articleResults = document.getElementById("article-results");
+    // Keep legacy article category keys compatible with the new category names.
+    const categoryAliases = {
+        "tech-news": "news", "trending": "news",
+        "solutions": "solutions", "problem-solutions": "solutions",
+        "personal-insights": "insights", "insights": "insights",
+        "how-to": "guides", "how-to-guides": "guides"
+    };
+    const categoryOf = card => {
+        const raw = (card.dataset.category || "").trim().toLowerCase();
+        return categoryAliases[raw] || raw;
+    };
 
-    if (!articleResults || !emptyState) {
-        return;
-    }
-
+    // Derive counts from the article cards so counts stay current as articles are added.
+    const counts = { news: 0, guides: 0, solutions: 0, insights: 0, reviews: 0 };
+    cards.forEach(card => {
+        const category = categoryOf(card);
+        if (Object.prototype.hasOwnProperty.call(counts, category)) counts[category] += 1;
+        card.dataset.category = category;
+    });
+    filterButtons.forEach(button => {
+        const key = button.dataset.filter || "all";
+        const count = key === "all" ? cards.length : (counts[key] || 0);
+        const countNode = button.querySelector(".filter-count");
+        if (countNode) countNode.textContent = String(count);
+        // Keep every category visible so readers can see the planned sections.
+        // Empty categories show a coming-soon message when selected.
+    });
+    if (countLabel) countLabel.textContent = String(cards.length);
 
     let activeCategory = "all";
-
     let searchText = "";
-
-
-    /* -------------------------------------
-       UPDATE ARTICLE COUNT
-    ------------------------------------- */
-
-    if (articleCount) {
-
-        articleCount.textContent = articleCards.length;
-
-    }
-
-
-    /* -------------------------------------
-       FILTER ARTICLES
-    ------------------------------------- */
-
     function filterArticles() {
-
-        let visibleCount = 0;
-
-        articleCards.forEach((card) => {
-
-            const category = card.dataset.category || "";
-
-            const searchableText = [
-
-                card.dataset.title || "",
-
-                card.dataset.tags || "",
-
-                card.textContent || ""
-
-            ].join(" ").toLowerCase();
-
-
-            const matchesCategory =
-
-                activeCategory === "all" ||
-
-                category === activeCategory;
-
-
-            const matchesSearch =
-
-                searchableText.includes(searchText);
-
-
-            const shouldShow =
-
-                matchesCategory && matchesSearch;
-
-
-            card.hidden = !shouldShow;
-
-            if (shouldShow) {
-
-                visibleCount++;
-
-            }
-
+        let visible = 0;
+        cards.forEach(card => {
+            const searchable = [card.dataset.title, card.dataset.tags, card.textContent]
+                .filter(Boolean).join(" ").toLowerCase();
+            const matchesCategory = activeCategory === "all" || categoryOf(card) === activeCategory;
+            const matchesSearch = searchable.includes(searchText);
+            const show = matchesCategory && matchesSearch;
+            card.hidden = !show;
+            if (show) visible += 1;
         });
-
-
-        /* ---------------------------------
-           SHOW THE APPROPRIATE EMPTY STATE
-        --------------------------------- */
-
-        if (visibleCount === 0) {
-
-            emptyState.classList.remove("hidden");
-
-            if (articleCards.length === 0) {
-
-                emptyHeading.textContent =
-                    "A library of ideas is taking shape.";
-
-                emptyDescription.textContent =
-                    "New articles will appear here as JSLearnia publishes technology updates, practical solutions and helpful guides.";
-
-            } else {
-
-                emptyHeading.textContent =
-                    "No matching articles found.";
-
-                emptyDescription.textContent =
-                    "Try another search term or choose a different article category.";
-
+        if (emptyState) {
+            emptyState.classList.toggle("hidden", visible !== 0);
+            if (visible === 0) {
+                if (cards.length === 0) {
+                    emptyHeading.textContent = "A library of ideas is taking shape.";
+                    emptyDescription.textContent = "New articles will appear here as JSLearnia publishes useful guides, technology updates and practical solutions.";
+                } else if (activeCategory !== "all" && (counts[activeCategory] || 0) === 0 && !searchText) {
+                    emptyHeading.textContent = "More articles coming soon.";
+                    emptyDescription.textContent = "We're preparing articles for this category. Please check back soon.";
+                } else {
+                    emptyHeading.textContent = "No matching articles found.";
+                    emptyDescription.textContent = "Try another search term or choose a different article category.";
+                }
             }
-
-        } else {
-
-            emptyState.classList.add("hidden");
-
         }
-
     }
-
-
-    /* -------------------------------------
-       SEARCH FIELD
-    ------------------------------------- */
-
-    if (searchInput) {
-
-        searchInput.addEventListener("input", () => {
-
-            searchText = searchInput.value
-                .trim()
-                .toLowerCase();
-
-            if (clearButton) {
-
-                clearButton.classList.toggle(
-                    "visible",
-                    searchText.length > 0
-                );
-
-            }
-
-            filterArticles();
-
-        });
-
-    }
-
-
-    /* -------------------------------------
-       CLEAR SEARCH
-    ------------------------------------- */
-
-    if (clearButton && searchInput) {
-
-        clearButton.addEventListener("click", () => {
-
-            searchInput.value = "";
-
-            searchText = "";
-
-            clearButton.classList.remove("visible");
-
-            filterArticles();
-
-            searchInput.focus();
-
-        });
-
-    }
-
-
-    /* -------------------------------------
-       CATEGORY FILTER BUTTONS
-    ------------------------------------- */
-
-    function setCategory(category) {
-
-        activeCategory = category;
-
-        filterButtons.forEach((button) => {
-
-            button.classList.toggle(
-                "active",
-                button.dataset.filter === category
-            );
-
-        });
-
-        filterArticles();
-
-    }
-
-
-    filterButtons.forEach((button) => {
-
+    filterButtons.forEach(button => {
         button.addEventListener("click", () => {
-
-            setCategory(button.dataset.filter || "all");
-
+            activeCategory = button.dataset.filter || "all";
+            filterButtons.forEach(item => {
+                const active = item === button;
+                item.classList.toggle("active", active);
+                item.setAttribute("aria-pressed", String(active));
+            });
+            filterArticles();
         });
-
     });
-
-
-    /* -------------------------------------
-       CATEGORY CARDS
-    ------------------------------------- */
-
-    topicCards.forEach((card) => {
-
-        card.addEventListener("click", () => {
-
-            const selectedCategory = card.dataset.topic || "all";
-
-            setCategory(selectedCategory);
-
-
-            const library = document.getElementById("article-library");
-
-            if (library) {
-
-                library.scrollIntoView({
-
-                    behavior: window.matchMedia(
-                        "(prefers-reduced-motion: reduce)"
-                    ).matches ? "auto" : "smooth"
-
-                });
-
-            }
-
+    if (searchInput) {
+        searchInput.addEventListener("input", () => {
+            searchText = searchInput.value.trim().toLowerCase();
+            filterArticles();
         });
-
-    });
-
-
-    /* -------------------------------------
-       INITIAL PAGE STATE
-    ------------------------------------- */
-
+    }
     filterArticles();
-
 });

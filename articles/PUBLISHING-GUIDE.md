@@ -16,7 +16,7 @@ JSLearnia is a static HTML site. There is no admin panel or database. Each publi
 4. Replace the article heading, category, author, publication date, updated date and reading time. Use ISO dates (`YYYY-MM-DD`) in each `time datetime` attribute.
 5. Write meaningful sections with unique IDs. Update the sidebar table-of-contents links so each points to a matching section ID. Remove the code example section if it is not relevant.
 6. Replace or remove the cover-image figure. Never leave `your-article-image.webp` as the image path. Use descriptive alt text and ensure the image file is included in the repository.
-7. Add an article card inside `#article-results` in `index.html`. Set `data-category` to one of: `news`, `solutions`, `guides`, `faqs`, `insights`, or `reviews`. Include `data-title` and `data-tags` so search can find it. Link the card to the article file.
+7. Add an article card inside `#article-results` in `index.html`. Set `data-category` to one of: `news` (Trending Topics), `guides` (How-to Guides), `solutions` (Problems & Solutions), `insights` (Personal Insights), or `reviews` (Reviews). The page calculates category counts automatically and hides categories with zero articles. Include `data-title` and `data-tags` so search can find it. Link the card to the article file.
 8. Add the new article URL to `sitemap.xml`.
 9. Test the article and listing page locally, then commit and push the files to GitHub.
 
