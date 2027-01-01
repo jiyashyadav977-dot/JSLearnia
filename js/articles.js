@@ -81,6 +81,26 @@ document.addEventListener("DOMContentLoaded", () => {
             filterArticles();
         });
     });
+    // Make the complete article card clickable while preserving normal link behaviour.
+    cards.forEach(card => {
+        const openArticle = () => {
+            const url = card.dataset.url || card.querySelector("h3 a[href], .article-card-link[href]")?.getAttribute("href");
+            if (url) window.location.href = url;
+        };
+
+        card.addEventListener("click", event => {
+            // Let links inside the card keep their own native navigation and context-menu behaviour.
+            if (event.target.closest("a, button, input, select, textarea")) return;
+            openArticle();
+        });
+
+        card.addEventListener("keydown", event => {
+            if (event.target !== card || (event.key !== "Enter" && event.key !== " ")) return;
+            event.preventDefault();
+            openArticle();
+        });
+    });
+
     if (searchInput) {
         searchInput.addEventListener("input", () => {
             searchText = searchInput.value.trim().toLowerCase();

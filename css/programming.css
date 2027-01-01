@@ -798,6 +798,32 @@
         box-shadow 0.25s ease;
 }
 
+/* Topic cards use their own subject glyph as a compact visual thumbnail. */
+.learning-topic-card {
+    overflow: hidden;
+}
+
+.learning-topic-card .learning-topic-icon {
+    order: -1;
+    width: calc(100% + 42px);
+    height: 104px;
+    flex: 0 0 104px;
+    margin: -21px -21px 15px;
+    border: 0;
+    border-bottom: 1px solid rgba(155, 108, 255, .24);
+    border-radius: 15px 15px 12px 12px;
+    background: linear-gradient(125deg, rgba(77, 54, 173, .9), rgba(13, 91, 174, .78));
+    color: #f1edff;
+    font-size: 34px;
+    font-weight: 800;
+    text-shadow: 0 4px 20px rgba(5, 9, 35, .45);
+}
+
+.sql-topic-library .learning-topic-icon {
+    background: linear-gradient(125deg, rgba(13, 105, 132, .9), rgba(37, 53, 145, .82));
+    color: #d8ffff;
+}
+
 .learning-topic-card:hover {
     transform: translateY(-5px);
 

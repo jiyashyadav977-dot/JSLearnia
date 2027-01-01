@@ -6,3 +6,16 @@
 .global-search-trigger{border:1px solid #3b486b;border-radius:10px;background:#121b32;color:#dce4ff;font-size:1.35rem;line-height:1;padding:.48rem .7rem;cursor:pointer}.global-search-trigger:hover,.global-search-trigger:focus-visible{border-color:#8297ff;outline:2px solid transparent;color:#fff}
 
 .global-search-trigger{border:1px solid #3b486b;border-radius:10px;background:#121b32;color:#dce4ff;font-size:1.35rem;line-height:1;padding:.48rem .7rem;cursor:pointer}.global-search-trigger:hover,.global-search-trigger:focus-visible{border-color:#8297ff;outline:2px solid transparent;color:#fff}
+
+/* Subject-matched visual header for Digital Automation Hub cards. */
+.launch-card { overflow: hidden; }
+.launch-card .launch-icon { width: calc(100% + 3rem); height: 104px; flex: 0 0 104px; margin: -1.5rem -1.5rem .15rem; border-radius: 19px 19px 12px 12px; background: linear-gradient(125deg, rgba(77,54,173,.92), rgba(13,91,174,.82)); color: #f3efff; font-size: 2.35rem; box-shadow: inset 0 -1px rgba(180,190,255,.2); }
+.launch-card:nth-child(2) .launch-icon { background: linear-gradient(125deg, #075b85, #263d9d); }
+.launch-card:nth-child(3) .launch-icon { background: linear-gradient(125deg, #176d62, #274f9b); }
+.launch-card:nth-child(4) .launch-icon { background: linear-gradient(125deg, #214b9d, #5334a5); }
+.launch-card:nth-child(5) .launch-icon { background: linear-gradient(125deg, #4a347f, #164b83); }
+
+/* Topic-matched visual headers for Digital Automation Hub cards. */
+.launch-card-image{display:block;width:calc(100% + 3rem);height:142px;flex:0 0 142px;object-fit:cover;margin:-1.5rem -1.5rem .15rem;border-radius:19px 19px 12px 12px;border-bottom:1px solid rgba(160,185,255,.22);background:linear-gradient(125deg,#30217b,#075b9b)}
+.launch-card:hover .launch-card-image{filter:saturate(1.08);}
+@media(max-width:600px){.launch-card-image{height:132px;flex-basis:132px}}

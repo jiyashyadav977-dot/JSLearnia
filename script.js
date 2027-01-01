@@ -423,3 +423,30 @@ if (canvas && !prefersReducedMotion) {
 /* =========================================
    END OF JSLearnia JAVASCRIPT
 ========================================= */
+
+
+/* Make complete content cards clickable across JSLearnia.
+   Existing links remain the source of truth; inner controls keep their own actions. */
+document.addEventListener("DOMContentLoaded", () => {
+    const cardSelector = ".feature-card, .home-hub-card, .hub-feature-card, .category-card, .page-card, .topic-card, .article-card, .language-card, .learning-topic-card, .resource-category-card, .resource-card, .code-category-card, .code-card, .program-code-card";
+    const cards = document.querySelectorAll(cardSelector);
+    cards.forEach((card) => {
+        // Cards that are already anchors are naturally clickable over their full area.
+        if (card.matches("a[href]")) return;
+        const primaryLink = card.querySelector("a[href]:not([download]):not([href^='#'])") || card.querySelector("a[href]");
+        if (!primaryLink) return;
+        card.classList.add("is-whole-card-clickable");
+        if (!card.hasAttribute("tabindex")) card.setAttribute("tabindex", "0");
+        card.setAttribute("role", "link");
+        card.addEventListener("click", (event) => {
+            if (event.target.closest("a, button, input, textarea, select, label, summary, [role='button'], [contenteditable='true']")) return;
+            if (event.defaultPrevented) return;
+            primaryLink.click();
+        });
+        card.addEventListener("keydown", (event) => {
+            if (event.target !== card || (event.key !== "Enter" && event.key !== " ")) return;
+            event.preventDefault();
+            primaryLink.click();
+        });
+    });
+});

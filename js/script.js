@@ -480,39 +480,40 @@ if (!prefersReducedMotion) {
 })();
 
 
-/* JSLearnia search shortcut: Ctrl/Cmd + K opens the Hub search. */
+/* Unified site search navigation.
+   Resolve the Hub URL from this shared script so it works from nested pages too. */
 document.addEventListener("DOMContentLoaded", () => {
   const trigger = document.getElementById("global-search-trigger");
   const hubSearch = document.getElementById("hub-search");
-  const hubLink = document.querySelector(".nav-dropdown > a");
-  function openHubSearch() {
-    if (hubSearch) { hubSearch.focus(); hubSearch.scrollIntoView({behavior: "smooth", block: "center"}); }
-    else if (hubLink) { window.location.href = new URL(hubLink.getAttribute("href"), window.location.href).href + "#hub-search"; }
+  const scriptTag = document.querySelector('script[src*="js/script.js"]');
+  const scriptUrl = scriptTag ? new URL(scriptTag.getAttribute("src"), document.baseURI) : null;
+  const hubUrl = scriptUrl
+    ? new URL("../programming/index.html", scriptUrl)
+    : new URL("programming/index.html", document.baseURI);
+  hubUrl.hash = "hub-search";
+
+  function openSiteSearch() {
+    if (hubSearch) {
+      hubSearch.focus({ preventScroll: true });
+      hubSearch.scrollIntoView({ behavior: "smooth", block: "center" });
+      return;
+    }
+    window.location.assign(hubUrl.href);
   }
-  trigger?.addEventListener("click", openHubSearch);
+
+  trigger?.addEventListener("click", openSiteSearch);
   document.addEventListener("keydown", (event) => {
     if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
-      event.preventDefault(); openHubSearch();
+      event.preventDefault();
+      openSiteSearch();
     }
   });
-  if (window.location.hash === "#hub-search" && hubSearch) hubSearch.focus();
-});
 
-
-/* JSLearnia search shortcut: Ctrl/Cmd + K opens the Hub search. */
-document.addEventListener("DOMContentLoaded", () => {
-  const trigger = document.getElementById("global-search-trigger");
-  const hubSearch = document.getElementById("hub-search");
-  const hubUrl = new URL("programming/index.html", document.currentScript?.src || window.location.href);
-  function openHubSearch() {
-    if (hubSearch) { hubSearch.focus(); hubSearch.scrollIntoView({behavior: "smooth", block: "center"}); }
-    else { window.location.href = new URL("programming/index.html", window.location.href).href + "#hub-search"; }
+  if (window.location.hash === "#hub-search" && hubSearch) {
+    requestAnimationFrame(() => {
+      hubSearch.focus({ preventScroll: true });
+      hubSearch.scrollIntoView({ behavior: "smooth", block: "center" });
+    });
   }
-  trigger?.addEventListener("click", openHubSearch);
-  document.addEventListener("keydown", (event) => {
-    if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
-      event.preventDefault(); openHubSearch();
-    }
-  });
-  if (window.location.hash === "#hub-search" && hubSearch) hubSearch.focus();
 });
+

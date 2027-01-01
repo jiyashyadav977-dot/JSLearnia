@@ -2324,3 +2324,8 @@ main,
     }
 
 }
+
+
+/* Full-card click targets (navigation cards and article/resource tiles). */
+.is-whole-card-clickable { cursor: pointer; }
+.is-whole-card-clickable:focus-visible { outline: 2px solid var(--accent, #7c8cff); outline-offset: 4px; }
